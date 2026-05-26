@@ -19,5 +19,10 @@ public class EmployeDao {
 		
 		template.save(e);
 	}
+	
+	public void updateEmp(Employee e) {
+		
+		template.update(e);
+	}
 
 }
